@@ -23,8 +23,8 @@ This wiki contains resources related to professional development topics, created
 * > [4.4 NGO and Private Sector Jobs](https://github.com/goodgracious23/wilklab_professional_devo/wiki/4.4-NGO-&-Private-Sector-Jobs)
 ***
 **GRAD SCHOOL RESOURCES**
-* > 5.1 Tips for being successful in grad school
-* > 5.2 Getting into grad school
-* > 5.3 Fellowship Applications
+* > [5.1 Being successful in grad school]
+* > [5.2 Getting into grad school]
+* > [5.3 Fellowship Applications]
 ***
 **DEI RESOURCES**
