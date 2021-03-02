@@ -4,13 +4,13 @@ This wiki contains resources related to professional development topics, created
 ***
 **COMMUNICATION**
 * > [1.1 Scientific Writing](https://github.com/goodgracious23/wilklab_professional_devo/wiki/Scientific-Writing)
-* > 1.2 Science Communication
-* >>  1.2.1 Presentations
-* >> 1.2.2 Graphics and Data Visualization
+* > [1.2 Science Communication](https://github.com/goodgracious23/wilklab_professional_devo/wiki/1.2-Science-Communication)
+* >> [1.2.1 Presentations](https://github.com/goodgracious23/wilklab_professional_devo/wiki/1.2.1-Presentations)
+* >> [1.2.2 Graphics and Data Visualization](https://github.com/goodgracious23/wilklab_professional_devo/wiki/1.2.2-Graphics-and-Data-Visualization)
 ***
 **DATA RESOURCES**
-* > 2.1 Data Management
-* > 2.2 Getting started with GitHub
+* > [2.1 Data Management](https://github.com/goodgracious23/wilklab_professional_devo/wiki/2.1-Data-Management)
+* > [2.2 Getting started with GitHub](https://github.com/goodgracious23/wilklab_professional_devo/wiki/2.2-GitHub-Resources-and-Tutorials)
 * > 2.3 R Tutorials
 ***
 **STATISTICS RESOURCES**
