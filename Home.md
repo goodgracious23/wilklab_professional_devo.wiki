@@ -11,10 +11,10 @@ This wiki contains resources related to professional development topics, created
 **DATA RESOURCES**
 * > [2.1 Data Management](https://github.com/goodgracious23/wilklab_professional_devo/wiki/2.1-Data-Management)
 * > [2.2 Getting started with GitHub](https://github.com/goodgracious23/wilklab_professional_devo/wiki/2.2-GitHub-Resources-and-Tutorials)
-* > 2.3 R Tutorials
+* > [2.3 R Tutorials](https://github.com/goodgracious23/wilklab_professional_devo/wiki/2.3-R-Resources-and-Tutorials)
 ***
 **STATISTICS RESOURCES**
-* > 3.1 Stats Resources and Tutorials
+* > [3.1 Stats Resources and Tutorials](https://github.com/goodgracious23/wilklab_professional_devo/wiki/3.1-Statistics-Resources)
 ***
 **JOB RESOURCES**
 * > 4.1 Academic Jobs
