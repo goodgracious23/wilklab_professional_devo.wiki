@@ -1,5 +1,5 @@
 ## Wilkinson Lab Professional Development Wiki
-In this space you will find resources related to professional development topics, created and collated by the Wilkinson Lab members. 
+This wiki contains resources related to professional development topics, created and collated by the Wilkinson Lab members. 
 ***
 
 * > Scientific Writing
