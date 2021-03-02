@@ -1,12 +1,33 @@
 ## Wilkinson Lab Professional Development Wiki
 
 This wiki contains resources related to professional development topics, created and collated by the Wilkinson Lab members. 
-* > [Scientific Writing](https://github.com/goodgracious23/wilklab_professional_devo/wiki/Scientific-Writing)
-* > Presentations
-* > Graphics and Data Visualization
-* > Science Communication
-
-* > Data Management
-* > Getting started with GitHub
-* > R Tutorials
-* > Stats Resources and Tutorials
+***
+**COMMUNICATION**
+* > [1.1 Scientific Writing](https://github.com/goodgracious23/wilklab_professional_devo/wiki/Scientific-Writing)
+* > 1.2 Science Communication
+* >>  1.2.1 Presentations
+* >> 1.2.2 Graphics and Data Visualization
+***
+**DATA RESOURCES**
+* > 2.1 Data Management
+* > 2.2 Getting started with GitHub
+* > 2.3 R Tutorials
+***
+**STATISTICS RESOURCES**
+* > 3.1 Stats Resources and Tutorials
+***
+**JOB RESOURCES**
+* > 4.1 Academic Jobs
+* >> 4.1.1 Post Docs
+* >> 4.1.2 Faculty Jobs
+* >> 4.1.3 Non-faculty Academic Jobs
+* > 4.2 Government Agency Jobs
+* > 4.3 NGO Jobs
+* > 4.4 Private Sector Jobs
+***
+**GRAD SCHOOL RESOURCES**
+* > 5.1 Tips for being successful in grad school
+* > 5.2 Getting into grad school
+* > 5.3 Fellowship Applications
+***
+**DEI RESOURCES**
