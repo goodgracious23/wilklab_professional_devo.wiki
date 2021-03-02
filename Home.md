@@ -5,6 +5,7 @@ This wiki contains resources related to professional development topics, created
 * > Scientific Writing
 * > Presentations
 * > Graphics and Data Visualization
+* > Science Communication
 
 * > Data Management
 * > Getting started with GitHub
