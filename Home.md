@@ -17,13 +17,10 @@ This wiki contains resources related to professional development topics, created
 * > [3.1 Stats Resources and Tutorials](https://github.com/goodgracious23/wilklab_professional_devo/wiki/3.1-Statistics-Resources)
 ***
 **JOB RESOURCES**
-* > 4.1 Academic Jobs
-* >> 4.1.1 Post Docs
-* >> 4.1.2 Faculty Jobs
-* >> 4.1.3 Non-faculty Academic Jobs
-* > 4.2 Government Agency Jobs
-* > 4.3 NGO Jobs
-* > 4.4 Private Sector Jobs
+* > 4.1 Post Doc Opportunities
+* > 4.2 Academic Jobs: Faculty & Non-Faculty
+* > 4.3 Government Agency Jobs
+* > 4.4 NGO and Private Sector Jobs
 ***
 **GRAD SCHOOL RESOURCES**
 * > 5.1 Tips for being successful in grad school
