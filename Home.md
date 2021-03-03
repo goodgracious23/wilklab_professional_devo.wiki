@@ -28,3 +28,4 @@ This wiki contains resources related to professional development topics, created
 * > [5.3 Fellowship Applications](https://github.com/goodgracious23/wilklab_professional_devo/wiki/5.3-Fellowships-for-Grad-Students)
 ***
 **DEI RESOURCES**
+* > [6.1 Creating a Diverse Lab Group](https://github.com/goodgracious23/wilklab_professional_devo/wiki/6.1-Creating-a-Diverse-Group)
