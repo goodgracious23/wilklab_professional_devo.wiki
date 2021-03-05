@@ -1,6 +1,8 @@
 ## Wilkinson Lab Handbook and Professional Development Wiki
 
 This wiki contains resources related to professional development topics, created and collated by the Wilkinson Lab members. If you use these resources, please make sure to cite and/or credit the creators of the content!
+
+![](https://photos.app.goo.gl/pkTb6HoQTKKABtoZ6)
 ***
 **COMMUNICATION**
 > * [1.1 Scientific Writing](https://github.com/goodgracious23/wilklab_professional_devo/wiki/Scientific-Writing)
