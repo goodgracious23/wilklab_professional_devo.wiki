@@ -31,7 +31,7 @@ This wiki contains resources related to professional development topics, created
 ***
 **DEI RESOURCES**
 > * [6.1 Creating a Diverse Lab Group](https://github.com/goodgracious23/wilklab_professional_devo/wiki/6.1-Creating-a-Diverse-Group)
-> * [6.2 DEI Readings]
+> * [6.2 DEI Readings](https://github.com/goodgracious23/wilklab_professional_devo/wiki/6.2-DEI-Readings
 ***
 **Wilkinson Lab Handbook**
 > * 7.1 Code of Conduct
