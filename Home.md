@@ -1,6 +1,6 @@
-## Wilkinson Lab Handbook, SOPs, and Professional Development Wiki
+## Wilkinson Lab Handbook and Professional Development Wiki
 
-This wiki contains resources related to professional development topics, standard operating procedures for field and laboratory protocols, created and collated by the Wilkinson Lab members. If you use these resources, please make sure to cite and/or credit the creators of the content!
+This wiki contains resources related to professional development topics, created and collated by the Wilkinson Lab members. If you use these resources, please make sure to cite and/or credit the creators of the content!
 ***
 **COMMUNICATION**
 > * [1.1 Scientific Writing](https://github.com/goodgracious23/wilklab_professional_devo/wiki/Scientific-Writing)
@@ -19,7 +19,10 @@ This wiki contains resources related to professional development topics, standar
 > * [3.1 Stats Resources and Tutorials](https://github.com/goodgracious23/wilklab_professional_devo/wiki/3.1-Statistics-Resources)
 ***
 **JOB RESOURCES**
-> * [4.1 Job Resources and Advice](https://github.com/goodgracious23/wilklab_professional_devo/wiki/4.1-Job-Resources) including postdoc, academic, government, NGO, and private sector
+> * [4.1 Postdoc Resources](https://github.com/goodgracious23/wilklab_professional_devo/wiki/4.1-Job-Resources) 
+> * [4.2 Academic Job Resources]
+> * [4.3 Government Agency Jobs (US)]
+> * [4.4 NGO and Private Sector Jobs]
 ***
 **GRAD SCHOOL RESOURCES**
 > * [5.1 Being successful in grad school](https://github.com/goodgracious23/wilklab_professional_devo/wiki/5.1-Being-a-Successful-Grad-Student)
