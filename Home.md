@@ -19,7 +19,7 @@ This wiki contains resources related to professional development topics, created
 > * [3.1 Stats Resources and Tutorials](https://github.com/goodgracious23/wilklab_professional_devo/wiki/3.1-Statistics-Resources)
 ***
 **JOB RESOURCES**
-> * [4.1 Job Resources and Advice] including postdoc, academic, government, NGO, and private sector
+> * [4.1 Job Resources and Advice](https://github.com/goodgracious23/wilklab_professional_devo/wiki/4.1-Job-Resources) including postdoc, academic, government, NGO, and private sector
 ***
 **GRAD SCHOOL RESOURCES**
 > * [5.1 Being successful in grad school](https://github.com/goodgracious23/wilklab_professional_devo/wiki/5.1-Being-a-Successful-Grad-Student)
