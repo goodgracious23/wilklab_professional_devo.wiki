@@ -6,7 +6,7 @@ This wiki contains resources related to professional development topics, created
 **COMMUNICATION**
 > * [1.1 Scientific Writing](https://github.com/goodgracious23/wilklab_professional_devo/wiki/Scientific-Writing)
 > * [1.2 Publication and Authorship Policies](https://github.com/goodgracious23/wilklab_professional_devo/wiki/1.2-Publication-and-Authorship-Policies)
-> * [1.3 Peer Review]
+> * [1.3 Peer Review](https://github.com/goodgracious23/wilklab_professional_devo/wiki/1.3-Peer-Review)
 > * [1.4 Science Communication](https://github.com/goodgracious23/wilklab_professional_devo/wiki/1.3-Science-Communication)
 >> * [1.4.1 Presentations](https://github.com/goodgracious23/wilklab_professional_devo/wiki/1.3.1-Presentations)
 >> * [1.4.2 Graphics and Data Visualization](https://github.com/goodgracious23/wilklab_professional_devo/wiki/1.3.2-Graphics-and-Data-Visualization)
