@@ -23,7 +23,7 @@ This wiki contains resources related to professional development topics, created
 **JOB RESOURCES**
 > * [4.1 Postdoc Resources](https://github.com/goodgracious23/wilklab_professional_devo/wiki/4.1-Job-Resources) 
 > * [4.2 Academic Job Resources]
-> * [4.3 Government Agency Jobs (US)](https://github.com/goodgracious23/wilklab_professional_devo/wiki/4.1-Job-Resources)
+> * [4.3 Government Agency Jobs (US)](https://github.com/goodgracious23/wilklab_professional_devo/wiki/4.3-Government-Agency-Jobs)
 > * [4.4 NGO and Private Sector Jobs](https://github.com/goodgracious23/wilklab_professional_devo/wiki/4.4-NGO-&-Private-Sector-Jobs)
 ***
 **GRAD SCHOOL RESOURCES**
